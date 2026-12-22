@@ -1,8 +1,8 @@
 # Left on Read, One Sentence: Your Funniest Excuse
 
 [![Make Fun bounty](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa.svg)](https://make.fun/bounties/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
-[![Rank](https://make.fun/badge/wantorieta15/left-read-20261222-akun2/rank.svg)](https://make.fun/bounties/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
-[![Reward](https://make.fun/badge/wantorieta15/left-read-20261222-akun2/reward.svg)](https://make.fun/bounties/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
+[![Rank](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/wantorieta15/left-read-20261222-akun2/rank.svg)](https://make.fun/bounties/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
+[![Reward](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/wantorieta15/left-read-20261222-akun2/reward.svg)](https://make.fun/bounties/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
 
 Entry for the [Make Fun](https://make.fun) bounty
 **"Left on Read, One Sentence: Your Funniest Excuse"**
