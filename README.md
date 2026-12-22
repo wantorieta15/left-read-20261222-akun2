@@ -21,8 +21,11 @@ one sentence, 1–240 characters, written to `entry.txt`.
   give the sentence two small voices without needing a second sentence.
 - **Escalation:** read it in the shower → answered out loud for a full
   minute → the brain filed it as done. Each clause raises the stakes.
-- **Final punch:** the `'??'` arriving *six days* later. The specific
-  number proves how long the sender had been waiting.
+- **Final punch:** the `'??'` arriving *six days* later wins head-to-head
+  because it is the only beat told in the sender's voice, not the
+  excuser's: two bare question marks prove the silence was noticed,
+  measured, and finally called out, while "six days" turns a vague
+  delay into a specific, shameful duration no stock excuse can match.
 - **No stock excuses:** no falling asleep, no dead wifi, no dead phone.
   Just a specific, embarrassing, honest memory failure.
 - **Clean flow:** zero em-dashes; commas and "and" keep it fast.
